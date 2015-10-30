@@ -13,23 +13,27 @@ Github地址：https://github.com/apkplug/apkplug_component_sdk
 2.配置主应用权限
 主应用需要几个基础的权限配置，请将以下的几个权限加入到主应用的AndroidManifest.xml中
 
-     <!-- 插件平台需要的权限! --> 
-     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE">
-     </uses-permission>
-     <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/> 
-     <uses-permission android:name="android.permission.INTERNET"/>
-     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+
+    <!-- 插件平台需要的权限! -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+
 
 另外将一下加入到<application></application>节点中
 
+
     <!-- 插件平台需要的配置! -->
-      <activity
-          android:name="org.apkplug.app.apkplugActivity"  
-          android:theme="@style/android:Theme.Light"
-          android:configChanges="orientation|keyboardHidden"
-       />
+    <activity
+        android:name="org.apkplug.app.apkplugActivity"
+        android:theme="@style/android:Theme.Light"
+        android:configChanges="orientation|keyboardHidden"/>
+
 
 最后将我们从Apkplug管理后台申请到的AppAuth加入到配置文件中
 
+
     <meta-data android:name="apkplug-auth"android:value="xxxxxxxx" />
     
+
