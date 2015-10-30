@@ -54,8 +54,7 @@ Github地址：https://github.com/apkplug/apkplug_component_sdk
 通过ComponentManager获取所需组件 
 
 
-    ComponentManager.getInstance().searchComponent(
-        ComponentFactory.getInstance().getComponent("组件名称"), 
+    ComponentManager.getInstance().searchComponent("组件名称", 
         new ServerCallback<组件接口类型>(){
             @Override
             public void onSuccess(组件接口类型 service) {
