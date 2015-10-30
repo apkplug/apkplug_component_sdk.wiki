@@ -21,7 +21,7 @@ Github地址：https://github.com/apkplug/apkplug_component_sdk
     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
 
 
-另外将一下加入到<application></application>节点中
+另外将以下activity加入到<application></application>节点中
 
 
     <!-- 插件平台需要的配置! -->
@@ -36,4 +36,43 @@ Github地址：https://github.com/apkplug/apkplug_component_sdk
 
     <meta-data android:name="apkplug-auth"android:value="xxxxxxxx" />
     
+
+3.添加库支持和组件资源
+拷贝BundleCloud2.8.5-Release.jar,componentssdkV11.jar到主应  用lib目录，并compile 进项目。
+
+把要使用组件apk文件和components.json配置文件拷贝到主应用assets目录下。
+
+4.SDK初始化
+在Application类中初始化插件管理器
+
+
+    frame=FrameworkFactory.getInstance().start(null, this，null);
+    final BundleContext context=frame.getSystemBundleContext();
+    ComponentManager.getInstance().onInit(context);
+
+5.使用组件
+通过ComponentManager获取所需组件 
+
+
+    ComponentManager.getInstance().searchComponent(
+        ComponentFactory.getInstance().getComponent("组件名称"), 
+        new ServerCallback<组件接口类型>(){
+            @Override
+            public void onSuccess(组件接口类型 service) {
+                //成功获取到了组件的服务
+            }
+            @Override
+            public void onFailure(int errorNo, String strMsg)                       
+            {
+            }
+        });
+
+
+6.添加自定义组件
+把制作好的自定义组件添加到主应用assets目录下，并在assets目录下的components.json中注册自定义组件信息。
+
+
+
+
+
 
