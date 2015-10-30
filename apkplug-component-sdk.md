@@ -46,9 +46,14 @@ Github地址：https://github.com/apkplug/apkplug_component_sdk
 在Application类中初始化插件管理器
 
 
-    frame=FrameworkFactory.getInstance().start(null, this，null);
-    final BundleContext context=frame.getSystemBundleContext();
-    ComponentManager.getInstance().onInit(context);
+    public class MyApplication  extends ApkplugApplication {
+        @Override
+        public void onCreate() {
+            super.onCreate();
+            ComponentManager.getInstance().onInit(getFrame().getSystemBundleContext());
+        }
+    }
+
 
 5.使用组件
 通过ComponentManager获取所需组件 
