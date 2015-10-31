@@ -38,7 +38,7 @@ Github地址：https://github.com/apkplug/apkplug_component_sdk
     
 
 3.添加库支持和组件资源
-拷贝[BundleCloud2.8.7-Release.jar](http://apkplugdemo.oss-cn-qingdao.aliyuncs.com/ApkplugSDK2.8.7.zip),[componentssdkV11.jar](https://raw.githubusercontent.com/apkplug/apkplug_component_sdk/master/componentsdkV11.jar)到主应  用lib目录，并compile 进项目。
+拷贝[BundleCloud2.8.7-Release.jar](http://apkplugdemo.oss-cn-qingdao.aliyuncs.com/ApkplugSDK2.8.7.zip),[componentssdkV11.jar](https://raw.githubusercontent.com/apkplug/apkplug_component_sdk/master/componentsdkV12.jar)到主应  用lib目录，并compile 进项目。
 
 把要使用组件[apk文件](https://github.com/apkplug/apkplug_component_sdk/tree/master/app/src/main/assets)和[components.json](https://github.com/apkplug/apkplug_component_sdk/tree/master/app/src/main/assets)配置文件拷贝到主应用assets目录下。
 
